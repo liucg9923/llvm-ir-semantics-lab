@@ -38,6 +38,7 @@
 - [V3 实验协议和开发修订](docs/REDESIGN_V3.md)
 - [V3 云端部署与复现](docs/V3_DEPLOYMENT.md)
 - [验证记录](docs/VALIDATION.md)
+- [文献与实验工作报告](docs/LITERATURE_AND_WORK.md)
 - [研究主线](docs/RESEARCH_FRAMEWORK.md)与[参考文献](docs/REFERENCES.md)
 - [课堂 PPT 草稿](slides/README.md)
 - [许可、模型来源与输出条款](THIRD_PARTY_NOTICES.md)
